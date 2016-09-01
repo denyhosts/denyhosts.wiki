@@ -82,7 +82,8 @@ Check the status of the daemon
 
 `# /var/local/denyhosts/daemon-control status`
 
-NOTES:
+**NOTES:**
+
 I haven't gotten status to work in Centos, so I use this
 
 `# ps -ax | grep denyhosts`
