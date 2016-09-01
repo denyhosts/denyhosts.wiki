@@ -82,6 +82,9 @@ Check the status of the daemon
 
 `# /var/local/denyhosts/daemon-control status`
 
+NOTES:
 I haven't gotten status to work in Centos, so I use this
 
 `# ps -ax | grep denyhosts`
+
+If you do a ```pip install -U ipaddr``` and it shows that pip was installed.  Make note of the python version it installed in.  Mine installed in python 2.7. When trying to run ```python setup.py install``` I kept getting the message that ipaddr was missing. Doing ```python -V``` it shows me python 2.6.6. So to install denyhosts I had to use ```/usr/bin/env python2.7 setup.py install``` to do the install. Then in daemon-control I had to set python_bin from ```python``` to ```python2.7```. Then everything worked fine.
