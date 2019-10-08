@@ -68,7 +68,7 @@ Q. 2.11 	I just upgraded to 0.9.9 (or later) what do I need to do?
 
 Q. 2.12 	DenyHosts is unable to parse my syslog (or other) log file
 
-Q. 2.13 	Can I supply additional regular expressions to DenyHosts?
+Q. 2.13 	[Can I supply additional regular expressions to DenyHosts?] (https://github.com/denyhosts/denyhosts/wiki/Can-I-supply-additional-regular-expressions-to-DenyHosts)
 
 Q. 2.14 	What is the difference between FAILED_ENTRY_REGEX and USERDEF_FAILED_ENTRY_REGEX?
 
