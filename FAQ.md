@@ -1,13 +1,13 @@
 ## General
 Q. 1.0 	[What is DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/What-is-DenyHosts)
 
-Q. 1.1 	Who should use DenyHosts?
+Q. 1.1 	[Who should use DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Who-should-use-DenyHosts%3F)
 
-Q. 1.2 	Who wrote DenyHosts?
+Q. 1.2 	[Who wrote DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Who-wrote-DenyHosts%3F)
 
-Q. 1.3 	What steps can I take to make sshd more secure?
+Q. 1.3 	[What steps can I take to make sshd more secure?](https://github.com/denyhosts/denyhosts/wiki/What-steps-can-I-take-to-make-sshd-more-secure%3F)
 
-Q. 1.4 	What was the motivation behind DenyHosts?
+Q. 1.4 	[What was the motivation behind DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/What-was-the-motivation-behind-DenyHosts%3F)
 
 Q. 1.5 	How does DenyHosts work?
 
