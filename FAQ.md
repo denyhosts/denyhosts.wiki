@@ -1,62 +1,38 @@
 ## General
-Q. 1.0 	[What is DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/What-is-DenyHosts)
+[What is DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/What-is-DenyHosts)
 
-Q. 1.1 	[Who should use DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Who-should-use-DenyHosts%3F)
+[Who should use DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Who-should-use-DenyHosts%3F)
 
-Q. 1.2 	[Who wrote DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Who-wrote-DenyHosts%3F)
+[Who wrote DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Who-wrote-DenyHosts%3F)
 
-Q. 1.3 	[What steps can I take to make sshd more secure?](https://github.com/denyhosts/denyhosts/wiki/What-steps-can-I-take-to-make-sshd-more-secure%3F)
+[What steps can I take to make sshd more secure?](https://github.com/denyhosts/denyhosts/wiki/What-steps-can-I-take-to-make-sshd-more-secure%3F)
 
-Q. 1.4 	[What was the motivation behind DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/What-was-the-motivation-behind-DenyHosts%3F)
+[What was the motivation behind DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/What-was-the-motivation-behind-DenyHosts%3F)
 
-Q. 1.5 	How does DenyHosts work?
+[How does DenyHosts work?](https://github.com/denyhosts/denyhosts/wiki/How-does-DenyHosts-work)
 
-Q. 1.6 	What else does DenyHosts do?
+[I just installed DenyHosts and receive a SyntaxError: invalid syntax. What happened?](https://github.com/denyhosts/denyhosts/wiki/I-just-installed-DenyHosts-and-receive-a-SyntaxError:-invalid-syntax.-What-happened)
 
-Q. 1.7 	What are the requirements for running DenyHosts?
+[My server has an earlier version of Python installed, can I still run DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/My-server-has-an-earlier-version-of-Python-installed,-can-I-still-run-DenyHosts)
 
-Q. 1.8 	I just installed DenyHosts and receive a SyntaxError: invalid syntax. What happened?
+[The DenyHosts logo is cool, who designed it?](https://github.com/denyhosts/denyhosts/wiki/The-DenyHosts-logo-is-cool,-who-designed-it)
 
-Q. 1.9 	My server has an earlier version of Python installed, can I still run DenyHosts?
-
-Q. 1.10 	Will DenyHosts work with my sshd configuration?
-
-Q. 1.11 	This FAQ is cool... I want one! How did you create it?
-
-Q. 1.12 	The DenyHosts logo is cool, who designed it?
-
-Q. 1.13 	Where can I download DenyHosts from?
-
-Q. 1.14 	Is DenyHosts available as a Redhat or Fedora Core package?
-
-Q. 1.15 	Is DenyHosts available as a Debian package?
-
-Q. 1.16 	Is DenyHosts available for Mac OS/X?
-
-Q. 1.17 	Is DenyHosts available for Gentoo?
-
-Q. 1.18 	DenyHosts is cool, can I make a generous donation?
-
-Q. 1.19 	Are there other tools similar to DenyHosts?
+[Are there other tools similar to DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Are-there-other-tools-similar-to-DenyHosts)
 
 
 ## Configuring DenyHosts
 
-Q. 2.0 	How do I configure DenyHosts?
+[How do I configure DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/How-do-I-configure-DenyHosts)
 
-Q. 2.1 	How do I configure cron for DenyHosts use?
+[How do I configure cron for DenyHosts use?](https://github.com/denyhosts/denyhosts/wiki/How-do-I-configure-cron-for-DenyHosts-use)
 
-Q. 2.2 	How can I disable hostname lookups?
+[How can I disable hostname lookups?](https://github.com/denyhosts/denyhosts/wiki/How-can-I-disable-hostname-lookups)
 
-Q. 2.3 	Will DenyHosts work with metalog?
+[Will DenyHosts work with FreeBSD?](https://github.com/denyhosts/denyhosts/wiki/Will-DenyHosts-work-with-FreeBSD)
 
-Q. 2.4 	Will DenyHosts work with FreeBSD?
+[Can I use a non-standard hosts.deny file?](https://github.com/denyhosts/denyhosts/wiki/Can-I-use-a-non-standard-hosts.deny-file)
 
-Q. 2.5 	Will DenyHosts works with Solaris?
-
-Q. 2.6 	Can I use a non-standard hosts.deny file?
-
-Q. 2.7 	Can I use DenyHosts on FreeBSD using a non-standard hosts.deny file?
+[Can I use DenyHosts on FreeBSD using a non-standard hosts.deny file?](https://github.com/denyhosts/denyhosts/wiki/Can-I-use-DenyHosts-on-FreeBSD-using-a-non-standard-hosts.deny-file)
 
 Q. 2.8 	Can DenyHosts purge old entries added to the HOSTS_DENY file?
 
