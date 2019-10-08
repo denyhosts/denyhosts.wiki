@@ -1,0 +1,1 @@
+Although DenyHosts is designed for the use by Linux system administrators, the script can be useful to anybody running an sshd server.
