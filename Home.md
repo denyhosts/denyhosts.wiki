@@ -34,7 +34,7 @@
 
 [Can I use DenyHosts on FreeBSD using a non-standard hosts.deny file?](https://github.com/denyhosts/denyhosts/wiki/Can-I-use-DenyHosts-on-FreeBSD-using-a-non-standard-hosts.deny-file)
 
-Q. 2.8 	Can DenyHosts purge old entries added to the HOSTS_DENY file?
+[Can DenyHosts purge old entries added to the HOSTS_DENY file?](https://github.com/denyhosts/denyhosts/wiki/Can-DenyHosts-purge-old-entries-added-to-the-HOSTS_DENY-file)
 
 Q. 2.9 	What time values are appropriate for PURGE_DENY, DAEMON_SLEEP, DAEMON_PURGE?
 
