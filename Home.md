@@ -36,7 +36,7 @@
 
 [Can DenyHosts purge old entries added to the HOSTS_DENY file?](https://github.com/denyhosts/denyhosts/wiki/Can-DenyHosts-purge-old-entries-added-to-the-HOSTS_DENY-file)
 
-Q. 2.9 	What time values are appropriate for PURGE_DENY, DAEMON_SLEEP, DAEMON_PURGE?
+[What time values are appropriate for PURGE_DENY, DAEMON_SLEEP, DAEMON_PURGE?](https://github.com/denyhosts/denyhosts/wiki/What-time-values-are-appropriate-for-PURGE_DENY,-DAEMON_SLEEP,-DAEMON_PURGE)
 
 Q. 2.10 	I just upgraded to 1.0.0, what do I need to do?
 
