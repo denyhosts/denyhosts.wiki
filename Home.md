@@ -152,7 +152,7 @@ Q. 4.15 	How will information collected from me be used?
 
 Q. 4.16 	What is the acceptable use policy of the data that denyhosts.net provides?
 
-Q. 4.17 	I administer many commercial servers, can I run my own denyhosts.net server?
+[I administer many commercial servers, can I run my own denyhosts.net server?](https://github.com/denyhosts/denyhosts/wiki/I-administer-many-commercial-servers,-can-I-run-my-own-Denyhosts-Sync-Server)
 
 ## Building DenyHosts
 
