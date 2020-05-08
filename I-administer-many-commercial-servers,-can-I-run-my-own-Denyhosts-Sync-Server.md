@@ -1,0 +1,3 @@
+You may wish to run your own (aka local) DenyHosts Sync server to synchronize all DenyHosts daemons within your organization-- that is, if one server is attacked then the other servers on your network will automatically be protected from the attacker (based on their individual *SYNC\_INTERVAL* settings). The information collected by the local DenyHosts Sync server can be used by your organization for any legal purposes and would not be shared with other DenyHosts daemons (those that are not part of your network).
+
+The DenyHosts Sync Server is available on [GitHub](https://github.com/denyhosts/denyhosts_sync) and [Docker](https://hub.docker.com/r/adriel/denyhosts-sync/).
