@@ -19,6 +19,11 @@
 
 [Are there other tools similar to DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Are-there-other-tools-similar-to-DenyHosts)
 
+## Installing DenyHosts
+
+[CentOS](https://github.com/denyhosts/denyhosts/wiki/Centos-Install-Guide)
+
+[Debian](https://github.com/denyhosts/denyhosts/wiki/Debian-Install-Guide)
 
 ## Configuring DenyHosts
 
