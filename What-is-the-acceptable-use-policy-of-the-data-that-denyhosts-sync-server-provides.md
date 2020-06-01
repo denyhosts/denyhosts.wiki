@@ -1,0 +1,1 @@
+The ip addresses that are downloaded from the denyhosts.net server (for instance, by DenyHosts daemons that have synchronization download enabled) may not be used for any commercial purpose nor can this data be shared with the intent of profiting from it.
