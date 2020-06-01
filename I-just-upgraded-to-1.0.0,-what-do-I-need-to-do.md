@@ -1,0 +1,3 @@
+Users upgrading from versions prior to 0.9.9 should also see [this FAQ answer](https://github.com/denyhosts/denyhosts/wiki/I-just-upgraded-to-0.9.9-(or-later)-what-do-I-need-to-do).
+
+DenyHosts 1.0.0 adds two additional required configuration parameters that must be defined. You can refer to the *denyhosts.cfg-dist* file for sample usage of the new *DENY_THRESHOLD_ROOT* and *DENY_THRESHOLD_VALID* parameters. These parameters are also [documented](#threshold).
