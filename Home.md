@@ -57,7 +57,7 @@
 
 Q. 2.16 	Why isn't DenyHosts recognizing successful ssh logins?
 
-Q. 2.17 	What is the difference between DENY_THRESHOLD_INVALID, DENY_THRESHOLD_ROOT and DENY_THRESHOLD_VALID and DENY_THRESHOLD_RESTRICTED?
+[What is the difference between DENY_THRESHOLD_INVALID, DENY_THRESHOLD_ROOT and DENY_THRESHOLD_VALID and DENY_THRESHOLD_RESTRICTED?](https://github.com/denyhosts/denyhosts/wiki/What-is-the-difference-between-DENY_THRESHOLD_INVALID,-DENY_THRESHOLD_ROOT-and-DENY_THRESHOLD_VALID-and-DENY_THRESHOLD_RESTRICTED)
 
 Q. 2.18 	Can I specify a set of users that should never be able to login?
 
