@@ -59,7 +59,7 @@ Q. 2.16 	Why isn't DenyHosts recognizing successful ssh logins?
 
 [What is the difference between DENY_THRESHOLD_INVALID, DENY_THRESHOLD_ROOT and DENY_THRESHOLD_VALID and DENY_THRESHOLD_RESTRICTED?](https://github.com/denyhosts/denyhosts/wiki/What-is-the-difference-between-DENY_THRESHOLD_INVALID,-DENY_THRESHOLD_ROOT-and-DENY_THRESHOLD_VALID-and-DENY_THRESHOLD_RESTRICTED)
 
-Q. 2.18 	Can I specify a set of users that should never be able to login?
+[Can I specify a set of users that should never be able to login?](https://github.com/denyhosts/denyhosts/wiki/Can-I-specify-a-set-of-users-that-should-never-be-able-to-login)
 
 Q. 2.19 	Can I specify an alternate timestamp format for the DAEMON_LOG file?
 
