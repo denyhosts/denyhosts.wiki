@@ -51,7 +51,7 @@
 
 [Can I supply additional regular expressions to DenyHosts?](https://github.com/denyhosts/denyhosts/wiki/Can-I-supply-additional-regular-expressions-to-DenyHosts)
 
-Q. 2.14 	What is the difference between FAILED_ENTRY_REGEX and USERDEF_FAILED_ENTRY_REGEX?
+[What is the difference between FAILED_ENTRY_REGEX and USERDEF_FAILED_ENTRY_REGEX?](https://github.com/denyhosts/denyhosts/wiki/What-is-the-difference-between-FAILED_ENTRY_REGEX-and-USERDEF_FAILED_ENTRY_REGEX)
 
 Q. 2.15 	Can I use DenyHosts with djb multilog?
 
