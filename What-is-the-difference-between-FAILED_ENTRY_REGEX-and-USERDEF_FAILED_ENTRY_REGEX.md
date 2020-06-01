@@ -1,0 +1,3 @@
+*FAILED_ENTRY_REGEX, FAILED_ENTRY_REGEX2, FAILED_ENTRY_REGEX3 ...* refer to the regular expressions that DenyHosts uses in order to recognize hackers. Under most circumstances these are adequate. However, if DenyHosts is unable to parse your logfile then these [regular expressions should be overridden](#custom_regex) in your configuration file.
+
+The optional [USERDEF_FAILED_ENTRY_REGEX](#userdef_regex) configuration parameter can be specified in order to add additional regular expressions to DenyHosts which may allow it to identify more hacker attempts based on your particular configuration. Therefore, these regular expressions do not replace the non-*USERDEF* versions and are intended to extend DenyHosts hacker recognition.
