@@ -43,7 +43,7 @@
 
 [What time values are appropriate for PURGE_DENY, DAEMON_SLEEP, DAEMON_PURGE?](https://github.com/denyhosts/denyhosts/wiki/What-time-values-are-appropriate-for-PURGE_DENY,-DAEMON_SLEEP,-DAEMON_PURGE)
 
-Q. 2.10 	I just upgraded to 1.0.0, what do I need to do?
+[I just upgraded to 1.0.0, what do I need to do](https://github.com/denyhosts/denyhosts/wiki/I-just-upgraded-to-1.0.0,-what-do-I-need-to-do)
 
 Q. 2.11 	I just upgraded to 0.9.9 (or later) what do I need to do?
 
