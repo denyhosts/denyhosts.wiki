@@ -4,7 +4,7 @@
 
 *DENY_THRESHOLD_VALID* - applies to existent user accounts (those that exist within /etc/passwd)
 
-*DENY_THRESHOLD_RESTRICTED* - (New in v2.1) Applies to the optionally defined usernames in WORK_DIR/restricted-usernames. See [restricted users](#restricted) for more details.
+*DENY_THRESHOLD_RESTRICTED* - (New in v2.1) Applies to the optionally defined usernames in WORK_DIR/restricted-usernames. See [restricted users](https://github.com/denyhosts/denyhosts/wiki/Can-I-specify-a-set-of-users-that-should-never-be-able-to-login) for more details.
 
 Typically, the value for *DENY_THRESHOLD_VALID* should be larger than the *DENY_THRESHOLD_INVALID* value and the value for *DENY_THRESHOLD_ROOT* should be less than *DENY_THRESHOLD_INVALID*. That is:
  *DENY_THRESHOLD_ROOT \< DENY_THRESHOLD_INVALID \< DENY_THRESHOLD_VALID*
