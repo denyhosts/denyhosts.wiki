@@ -53,7 +53,7 @@
 
 [What is the difference between FAILED_ENTRY_REGEX and USERDEF_FAILED_ENTRY_REGEX?](https://github.com/denyhosts/denyhosts/wiki/What-is-the-difference-between-FAILED_ENTRY_REGEX-and-USERDEF_FAILED_ENTRY_REGEX)
 
-Q. 2.15 	Can I use DenyHosts with djb multilog?
+[Can I use DenyHosts with djb multilog?](https://github.com/denyhosts/denyhosts/wiki/Can-I-use-DenyHosts-with-djb-multilog)
 
 Q. 2.16 	Why isn't DenyHosts recognizing successful ssh logins?
 
